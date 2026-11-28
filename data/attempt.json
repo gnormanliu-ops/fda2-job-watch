@@ -1,32 +1,25 @@
 {
-  "run_time": "2026-11-27T19:30:25.327499Z",
+  "run_time": "2026-11-28T18:17:16.974074Z",
   "sources": [
     {
       "name": "DoorDash",
       "ats": "greenhouse",
       "ok": true,
-      "count": 402,
+      "count": 401,
       "attempted": true
     },
     {
       "name": "Robinhood",
       "ats": "greenhouse",
       "ok": true,
-      "count": 161,
-      "attempted": true
-    },
-    {
-      "name": "AECOM",
-      "ats": "smartrecruiters",
-      "ok": true,
-      "count": 5597,
+      "count": 162,
       "attempted": true
     },
     {
       "name": "Western Digital",
       "ats": "smartrecruiters",
       "ok": true,
-      "count": 333,
+      "count": 334,
       "attempted": true
     },
     {
@@ -35,17 +28,17 @@
       "ok": false,
       "count": 0,
       "attempted": true,
-      "error": "Unvalidated candidate returned zero jobs; no initial snapshot saved"
+      "error": "Candidate returned zero jobs; no initial snapshot saved"
     },
     {
-      "name": "Boeing",
-      "ats": "workday",
+      "name": "AECOM",
+      "ats": "smartrecruiters",
       "ok": true,
-      "count": 40,
+      "count": 5595,
       "attempted": true
     },
     {
-      "name": "GE Aerospace",
+      "name": "3M",
       "ats": "workday",
       "ok": false,
       "count": 0,
@@ -54,76 +47,13 @@
       "error_code": "rate_limited"
     },
     {
-      "name": "GE Vernova",
-      "ats": "workday",
-      "ok": false,
-      "count": 0,
-      "attempted": false,
-      "error_code": "deferred",
-      "error": "Deferred after workday rate limit; no request sent"
-    },
-    {
-      "name": "General Motors",
-      "ats": "workday",
-      "ok": false,
-      "count": 0,
-      "attempted": false,
-      "error_code": "deferred",
-      "error": "Deferred after workday rate limit; no request sent"
-    },
-    {
-      "name": "Applied Materials",
-      "ats": "workday",
-      "ok": false,
-      "count": 0,
-      "attempted": false,
-      "error_code": "deferred",
-      "error": "Deferred after workday rate limit; no request sent"
-    },
-    {
-      "name": "Micron Technology",
-      "ats": "workday",
-      "ok": false,
-      "count": 0,
-      "attempted": false,
-      "error_code": "deferred",
-      "error": "Deferred after workday rate limit; no request sent"
-    },
-    {
-      "name": "Intel",
-      "ats": "workday",
-      "ok": false,
-      "count": 0,
-      "attempted": false,
-      "error_code": "deferred",
-      "error": "Deferred after workday rate limit; no request sent"
-    },
-    {
-      "name": "Rockwell Automation",
-      "ats": "workday",
-      "ok": false,
-      "count": 0,
-      "attempted": false,
-      "error_code": "deferred",
-      "error": "Deferred after workday rate limit; no request sent"
-    },
-    {
-      "name": "3M",
-      "ats": "workday",
-      "ok": false,
-      "count": 0,
-      "attempted": false,
-      "error_code": "deferred",
-      "error": "Deferred after workday rate limit; no request sent"
-    },
-    {
       "name": "Pfizer",
       "ats": "workday",
       "ok": false,
       "count": 0,
-      "attempted": false,
-      "error_code": "deferred",
-      "error": "Deferred after workday rate limit; no request sent"
+      "attempted": true,
+      "error": "HTTP 429: workday rate limited; remaining requests for this provider deferred to a later scheduled collection (Retry-After 90s)",
+      "error_code": "rate_limited"
     },
     {
       "name": "Eli Lilly",
@@ -132,7 +62,7 @@
       "count": 0,
       "attempted": false,
       "error_code": "deferred",
-      "error": "Deferred after workday rate limit; no request sent"
+      "error": "workday request budget exhausted after 429; not attempted"
     },
     {
       "name": "Bristol Myers Squibb",
@@ -141,7 +71,7 @@
       "count": 0,
       "attempted": false,
       "error_code": "deferred",
-      "error": "Deferred after workday rate limit; no request sent"
+      "error": "workday request budget exhausted after 429; not attempted"
     },
     {
       "name": "Gilead Sciences",
@@ -150,7 +80,7 @@
       "count": 0,
       "attempted": false,
       "error_code": "deferred",
-      "error": "Deferred after workday rate limit; no request sent"
+      "error": "workday request budget exhausted after 429; not attempted"
     },
     {
       "name": "Caterpillar",
@@ -159,7 +89,7 @@
       "count": 0,
       "attempted": false,
       "error_code": "deferred",
-      "error": "Deferred after workday rate limit; no request sent"
+      "error": "workday request budget exhausted after 429; not attempted"
     },
     {
       "name": "Walmart",
@@ -168,7 +98,7 @@
       "count": 0,
       "attempted": false,
       "error_code": "deferred",
-      "error": "Deferred after workday rate limit; no request sent"
+      "error": "workday request budget exhausted after 429; not attempted"
     },
     {
       "name": "UPS",
@@ -177,7 +107,7 @@
       "count": 0,
       "attempted": false,
       "error_code": "deferred",
-      "error": "Deferred after workday rate limit; no request sent"
+      "error": "workday request budget exhausted after 429; not attempted"
     },
     {
       "name": "Target",
@@ -186,7 +116,7 @@
       "count": 0,
       "attempted": false,
       "error_code": "deferred",
-      "error": "Deferred after workday rate limit; no request sent"
+      "error": "workday request budget exhausted after 429; not attempted"
     },
     {
       "name": "CVS Health",
@@ -195,7 +125,7 @@
       "count": 0,
       "attempted": false,
       "error_code": "deferred",
-      "error": "Deferred after workday rate limit; no request sent"
+      "error": "workday request budget exhausted after 429; not attempted"
     },
     {
       "name": "Capital One",
@@ -204,7 +134,7 @@
       "count": 0,
       "attempted": false,
       "error_code": "deferred",
-      "error": "Deferred after workday rate limit; no request sent"
+      "error": "workday request budget exhausted after 429; not attempted"
     },
     {
       "name": "Mastercard",
@@ -213,7 +143,79 @@
       "count": 0,
       "attempted": false,
       "error_code": "deferred",
-      "error": "Deferred after workday rate limit; no request sent"
+      "error": "workday request budget exhausted after 429; not attempted"
+    },
+    {
+      "name": "Boeing",
+      "ats": "workday",
+      "ok": false,
+      "count": 0,
+      "attempted": false,
+      "error_code": "deferred",
+      "error": "workday request budget exhausted after 429; not attempted"
+    },
+    {
+      "name": "GE Aerospace",
+      "ats": "workday",
+      "ok": false,
+      "count": 0,
+      "attempted": false,
+      "error_code": "deferred",
+      "error": "workday request budget exhausted after 429; not attempted"
+    },
+    {
+      "name": "GE Vernova",
+      "ats": "workday",
+      "ok": false,
+      "count": 0,
+      "attempted": false,
+      "error_code": "deferred",
+      "error": "workday request budget exhausted after 429; not attempted"
+    },
+    {
+      "name": "General Motors",
+      "ats": "workday",
+      "ok": false,
+      "count": 0,
+      "attempted": false,
+      "error_code": "deferred",
+      "error": "workday request budget exhausted after 429; not attempted"
+    },
+    {
+      "name": "Applied Materials",
+      "ats": "workday",
+      "ok": false,
+      "count": 0,
+      "attempted": false,
+      "error_code": "deferred",
+      "error": "workday request budget exhausted after 429; not attempted"
+    },
+    {
+      "name": "Micron Technology",
+      "ats": "workday",
+      "ok": false,
+      "count": 0,
+      "attempted": false,
+      "error_code": "deferred",
+      "error": "workday request budget exhausted after 429; not attempted"
+    },
+    {
+      "name": "Intel",
+      "ats": "workday",
+      "ok": false,
+      "count": 0,
+      "attempted": false,
+      "error_code": "deferred",
+      "error": "workday request budget exhausted after 429; not attempted"
+    },
+    {
+      "name": "Rockwell Automation",
+      "ats": "workday",
+      "ok": false,
+      "count": 0,
+      "attempted": false,
+      "error_code": "deferred",
+      "error": "workday request budget exhausted after 429; not attempted"
     }
   ]
 }
