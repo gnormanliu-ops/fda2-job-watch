@@ -1,23 +1,37 @@
 {
-  "run_time": "2026-11-29T18:44:15.809381Z",
+  "run_time": "2026-11-30T23:27:41.267156Z",
   "first_run_date": "2026-11-04",
-  "days_with_success": 23,
-  "open": 14924,
-  "new_today": 48,
-  "removed_today": 44,
+  "days_with_success": 24,
+  "open": 14926,
+  "new_today": 180,
+  "removed_today": 182,
   "sources": [
-    {
-      "name": "Robinhood",
-      "ats": "greenhouse",
-      "ok": true,
-      "count": 162,
-      "attempted": true
-    },
     {
       "name": "DoorDash",
       "ats": "greenhouse",
       "ok": true,
-      "count": 401,
+      "count": 392,
+      "attempted": true
+    },
+    {
+      "name": "Robinhood",
+      "ats": "greenhouse",
+      "ok": true,
+      "count": 163,
+      "attempted": true
+    },
+    {
+      "name": "AECOM",
+      "ats": "smartrecruiters",
+      "ok": true,
+      "count": 5605,
+      "attempted": true
+    },
+    {
+      "name": "Western Digital",
+      "ats": "smartrecruiters",
+      "ok": true,
+      "count": 341,
       "attempted": true
     },
     {
@@ -27,29 +41,6 @@
       "count": 0,
       "attempted": true,
       "error": "Candidate returned zero jobs; no initial snapshot saved"
-    },
-    {
-      "name": "AECOM",
-      "ats": "smartrecruiters",
-      "ok": true,
-      "count": 5603,
-      "attempted": true
-    },
-    {
-      "name": "Western Digital",
-      "ats": "smartrecruiters",
-      "ok": true,
-      "count": 333,
-      "attempted": true
-    },
-    {
-      "name": "Pfizer",
-      "ats": "workday",
-      "ok": false,
-      "count": 0,
-      "attempted": true,
-      "error": "HTTP 429: workday rate limited; remaining requests for this provider deferred to a later scheduled collection (Retry-After 90s)",
-      "error_code": "rate_limited"
     },
     {
       "name": "Eli Lilly",
@@ -72,9 +63,9 @@
       "ats": "workday",
       "ok": false,
       "count": 0,
-      "attempted": false,
-      "error_code": "deferred",
-      "error": "workday request budget exhausted after 429; not attempted"
+      "attempted": true,
+      "error": "HTTP 429: workday rate limited; remaining requests for this provider deferred to a later scheduled collection (Retry-After 90s)",
+      "error_code": "rate_limited"
     },
     {
       "name": "Caterpillar",
@@ -213,6 +204,15 @@
     },
     {
       "name": "3M",
+      "ats": "workday",
+      "ok": false,
+      "count": 0,
+      "attempted": false,
+      "error_code": "deferred",
+      "error": "workday request budget exhausted after 429; not attempted"
+    },
+    {
+      "name": "Pfizer",
       "ats": "workday",
       "ok": false,
       "count": 0,
