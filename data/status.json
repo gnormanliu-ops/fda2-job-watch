@@ -1,23 +1,38 @@
 {
-  "run_time": "2026-12-02T08:03:12.911191Z",
+  "run_time": "2026-12-03T12:41:04.630808Z",
   "first_run_date": "2026-11-04",
-  "days_with_success": 25,
-  "open": 15059,
-  "new_today": 278,
-  "removed_today": 148,
+  "days_with_success": 26,
+  "open": 15065,
+  "new_today": 65,
+  "removed_today": 62,
   "sources": [
-    {
-      "name": "DoorDash",
-      "ats": "greenhouse",
-      "ok": true,
-      "count": 391,
-      "attempted": true
-    },
     {
       "name": "Robinhood",
       "ats": "greenhouse",
       "ok": true,
-      "count": 178,
+      "count": 180,
+      "attempted": true
+    },
+    {
+      "name": "DoorDash",
+      "ats": "greenhouse",
+      "ok": true,
+      "count": 395,
+      "attempted": true
+    },
+    {
+      "name": "AECOM",
+      "ats": "smartrecruiters",
+      "ok": false,
+      "count": 0,
+      "attempted": true,
+      "error": "SmartRecruiters total changed during paging"
+    },
+    {
+      "name": "Western Digital",
+      "ats": "smartrecruiters",
+      "ok": true,
+      "count": 349,
       "attempted": true
     },
     {
@@ -29,54 +44,29 @@
       "error": "Candidate returned zero jobs; no initial snapshot saved"
     },
     {
-      "name": "AECOM",
-      "ats": "smartrecruiters",
-      "ok": true,
-      "count": 5716,
-      "attempted": true
-    },
-    {
-      "name": "Western Digital",
-      "ats": "smartrecruiters",
-      "ok": true,
-      "count": 349,
-      "attempted": true
-    },
-    {
-      "name": "GE Vernova",
-      "ats": "workday",
-      "ok": false,
-      "count": 0,
-      "attempted": true,
-      "error": "HTTP 429: workday rate limited; remaining requests for this provider deferred to a later scheduled collection (Retry-After 90s)",
-      "error_code": "rate_limited"
-    },
-    {
       "name": "General Motors",
       "ats": "workday",
-      "ok": false,
-      "count": 0,
-      "attempted": true,
-      "error": "HTTP 429: workday rate limited; remaining requests for this provider deferred to a later scheduled collection (Retry-After 90s)",
-      "error_code": "rate_limited"
+      "ok": true,
+      "count": 40,
+      "attempted": true
     },
     {
       "name": "Applied Materials",
       "ats": "workday",
       "ok": false,
       "count": 0,
-      "attempted": false,
-      "error_code": "deferred",
-      "error": "workday request budget exhausted after 429; not attempted"
+      "attempted": true,
+      "error": "HTTP 429: workday rate limited; remaining requests for this provider deferred to a later scheduled collection (Retry-After 90s)",
+      "error_code": "rate_limited"
     },
     {
       "name": "Micron Technology",
       "ats": "workday",
       "ok": false,
       "count": 0,
-      "attempted": false,
-      "error_code": "deferred",
-      "error": "workday request budget exhausted after 429; not attempted"
+      "attempted": true,
+      "error": "HTTP 429: workday rate limited; remaining requests for this provider deferred to a later scheduled collection (Retry-After 90s)",
+      "error_code": "rate_limited"
     },
     {
       "name": "Intel",
@@ -215,6 +205,15 @@
     },
     {
       "name": "GE Aerospace",
+      "ats": "workday",
+      "ok": false,
+      "count": 0,
+      "attempted": false,
+      "error_code": "deferred",
+      "error": "workday request budget exhausted after 429; not attempted"
+    },
+    {
+      "name": "GE Vernova",
       "ats": "workday",
       "ok": false,
       "count": 0,
