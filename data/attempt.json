@@ -1,6 +1,13 @@
 {
-  "run_time": "2026-12-03T12:41:04.630808Z",
+  "run_time": "2026-12-04T19:12:34.045343Z",
   "sources": [
+    {
+      "name": "DoorDash",
+      "ats": "greenhouse",
+      "ok": true,
+      "count": 402,
+      "attempted": true
+    },
     {
       "name": "Robinhood",
       "ats": "greenhouse",
@@ -9,25 +16,10 @@
       "attempted": true
     },
     {
-      "name": "DoorDash",
-      "ats": "greenhouse",
-      "ok": true,
-      "count": 395,
-      "attempted": true
-    },
-    {
-      "name": "AECOM",
-      "ats": "smartrecruiters",
-      "ok": false,
-      "count": 0,
-      "attempted": true,
-      "error": "SmartRecruiters total changed during paging"
-    },
-    {
       "name": "Western Digital",
       "ats": "smartrecruiters",
       "ok": true,
-      "count": 349,
+      "count": 361,
       "attempted": true
     },
     {
@@ -39,20 +31,18 @@
       "error": "Candidate returned zero jobs; no initial snapshot saved"
     },
     {
-      "name": "General Motors",
-      "ats": "workday",
+      "name": "AECOM",
+      "ats": "smartrecruiters",
       "ok": true,
-      "count": 40,
+      "count": 5820,
       "attempted": true
     },
     {
       "name": "Applied Materials",
       "ats": "workday",
-      "ok": false,
-      "count": 0,
-      "attempted": true,
-      "error": "HTTP 429: workday rate limited; remaining requests for this provider deferred to a later scheduled collection (Retry-After 90s)",
-      "error_code": "rate_limited"
+      "ok": true,
+      "count": 40,
+      "attempted": true
     },
     {
       "name": "Micron Technology",
@@ -68,9 +58,9 @@
       "ats": "workday",
       "ok": false,
       "count": 0,
-      "attempted": false,
-      "error_code": "deferred",
-      "error": "workday request budget exhausted after 429; not attempted"
+      "attempted": true,
+      "error": "HTTP 429: workday rate limited; remaining requests for this provider deferred to a later scheduled collection (Retry-After 90s)",
+      "error_code": "rate_limited"
     },
     {
       "name": "Rockwell Automation",
@@ -209,6 +199,15 @@
     },
     {
       "name": "GE Vernova",
+      "ats": "workday",
+      "ok": false,
+      "count": 0,
+      "attempted": false,
+      "error_code": "deferred",
+      "error": "workday request budget exhausted after 429; not attempted"
+    },
+    {
+      "name": "General Motors",
       "ats": "workday",
       "ok": false,
       "count": 0,
