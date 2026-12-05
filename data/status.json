@@ -1,30 +1,23 @@
 {
-  "run_time": "2026-12-04T19:12:34.045343Z",
+  "run_time": "2026-12-05T18:49:24.672453Z",
   "first_run_date": "2026-11-04",
-  "days_with_success": 27,
-  "open": 15188,
-  "new_today": 571,
-  "removed_today": 448,
+  "days_with_success": 28,
+  "open": 15190,
+  "new_today": 54,
+  "removed_today": 52,
   "sources": [
-    {
-      "name": "DoorDash",
-      "ats": "greenhouse",
-      "ok": true,
-      "count": 402,
-      "attempted": true
-    },
     {
       "name": "Robinhood",
       "ats": "greenhouse",
       "ok": true,
-      "count": 180,
+      "count": 181,
       "attempted": true
     },
     {
-      "name": "Western Digital",
-      "ats": "smartrecruiters",
+      "name": "DoorDash",
+      "ats": "greenhouse",
       "ok": true,
-      "count": 361,
+      "count": 401,
       "attempted": true
     },
     {
@@ -39,14 +32,14 @@
       "name": "AECOM",
       "ats": "smartrecruiters",
       "ok": true,
-      "count": 5820,
+      "count": 5826,
       "attempted": true
     },
     {
-      "name": "Applied Materials",
-      "ats": "workday",
+      "name": "Western Digital",
+      "ats": "smartrecruiters",
       "ok": true,
-      "count": 40,
+      "count": 357,
       "attempted": true
     },
     {
@@ -213,6 +206,15 @@
     },
     {
       "name": "General Motors",
+      "ats": "workday",
+      "ok": false,
+      "count": 0,
+      "attempted": false,
+      "error_code": "deferred",
+      "error": "workday request budget exhausted after 429; not attempted"
+    },
+    {
+      "name": "Applied Materials",
       "ats": "workday",
       "ok": false,
       "count": 0,
