@@ -1,27 +1,19 @@
 {
-  "run_time": "2026-12-05T18:49:24.672453Z",
+  "run_time": "2026-12-06T18:46:09.983776Z",
   "sources": [
-    {
-      "name": "Robinhood",
-      "ats": "greenhouse",
-      "ok": true,
-      "count": 181,
-      "attempted": true
-    },
     {
       "name": "DoorDash",
       "ats": "greenhouse",
       "ok": true,
-      "count": 401,
+      "count": 402,
       "attempted": true
     },
     {
-      "name": "Sandisk",
-      "ats": "smartrecruiters",
-      "ok": false,
-      "count": 0,
-      "attempted": true,
-      "error": "Candidate returned zero jobs; no initial snapshot saved"
+      "name": "Robinhood",
+      "ats": "greenhouse",
+      "ok": true,
+      "count": 179,
+      "attempted": true
     },
     {
       "name": "AECOM",
@@ -38,13 +30,12 @@
       "attempted": true
     },
     {
-      "name": "Micron Technology",
-      "ats": "workday",
+      "name": "Sandisk",
+      "ats": "smartrecruiters",
       "ok": false,
       "count": 0,
       "attempted": true,
-      "error": "HTTP 429: workday rate limited; remaining requests for this provider deferred to a later scheduled collection (Retry-After 90s)",
-      "error_code": "rate_limited"
+      "error": "Candidate returned zero jobs; no initial snapshot saved"
     },
     {
       "name": "Intel",
@@ -60,9 +51,9 @@
       "ats": "workday",
       "ok": false,
       "count": 0,
-      "attempted": false,
-      "error_code": "deferred",
-      "error": "workday request budget exhausted after 429; not attempted"
+      "attempted": true,
+      "error": "HTTP 429: workday rate limited; remaining requests for this provider deferred to a later scheduled collection (Retry-After 90s)",
+      "error_code": "rate_limited"
     },
     {
       "name": "3M",
@@ -210,6 +201,15 @@
     },
     {
       "name": "Applied Materials",
+      "ats": "workday",
+      "ok": false,
+      "count": 0,
+      "attempted": false,
+      "error_code": "deferred",
+      "error": "workday request budget exhausted after 429; not attempted"
+    },
+    {
+      "name": "Micron Technology",
       "ats": "workday",
       "ok": false,
       "count": 0,
