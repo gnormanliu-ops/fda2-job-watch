@@ -1,11 +1,18 @@
 {
-  "run_time": "2026-12-06T18:46:09.983776Z",
+  "run_time": "2026-12-07T23:52:41.610469Z",
   "first_run_date": "2026-11-04",
-  "days_with_success": 29,
-  "open": 15189,
-  "new_today": 11,
-  "removed_today": 12,
+  "days_with_success": 30,
+  "open": 15157,
+  "new_today": 200,
+  "removed_today": 232,
   "sources": [
+    {
+      "name": "Robinhood",
+      "ats": "greenhouse",
+      "ok": true,
+      "count": 177,
+      "attempted": true
+    },
     {
       "name": "DoorDash",
       "ats": "greenhouse",
@@ -14,24 +21,10 @@
       "attempted": true
     },
     {
-      "name": "Robinhood",
-      "ats": "greenhouse",
-      "ok": true,
-      "count": 179,
-      "attempted": true
-    },
-    {
-      "name": "AECOM",
-      "ats": "smartrecruiters",
-      "ok": true,
-      "count": 5826,
-      "attempted": true
-    },
-    {
       "name": "Western Digital",
       "ats": "smartrecruiters",
       "ok": true,
-      "count": 357,
+      "count": 358,
       "attempted": true
     },
     {
@@ -43,13 +36,11 @@
       "error": "Candidate returned zero jobs; no initial snapshot saved"
     },
     {
-      "name": "Intel",
-      "ats": "workday",
-      "ok": false,
-      "count": 0,
-      "attempted": true,
-      "error": "HTTP 429: workday rate limited; remaining requests for this provider deferred to a later scheduled collection (Retry-After 90s)",
-      "error_code": "rate_limited"
+      "name": "AECOM",
+      "ats": "smartrecruiters",
+      "ok": true,
+      "count": 5795,
+      "attempted": true
     },
     {
       "name": "Rockwell Automation",
@@ -65,9 +56,9 @@
       "ats": "workday",
       "ok": false,
       "count": 0,
-      "attempted": false,
-      "error_code": "deferred",
-      "error": "workday request budget exhausted after 429; not attempted"
+      "attempted": true,
+      "error": "HTTP 429: workday rate limited; remaining requests for this provider deferred to a later scheduled collection (Retry-After 90s)",
+      "error_code": "rate_limited"
     },
     {
       "name": "Pfizer",
@@ -215,6 +206,15 @@
     },
     {
       "name": "Micron Technology",
+      "ats": "workday",
+      "ok": false,
+      "count": 0,
+      "attempted": false,
+      "error_code": "deferred",
+      "error": "workday request budget exhausted after 429; not attempted"
+    },
+    {
+      "name": "Intel",
       "ats": "workday",
       "ok": false,
       "count": 0,
