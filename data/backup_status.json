@@ -1,5 +1,5 @@
 {
-  "run_time": "2026-12-08T22:03:40.116610+00:00",
+  "run_time": "2026-12-10T01:01:41.559090+00:00",
   "scope": "Supplementary only; excluded from official statistics",
   "attribution": "Job data: Headcount Labs (https://headcountlabs.com), ODbL 1.0. Job descriptions belong to their employers. Location data \u00a9 OpenStreetMap contributors and Overture Maps.",
   "license": "https://headcountlabs.com/license/",
@@ -146,16 +146,16 @@
     },
     {
       "name": "Eli Lilly",
-      "primary_ok": false,
+      "primary_ok": true,
       "cache": {
-        "state": "historical_only",
-        "date": "2026-11-30",
+        "state": "saved_snapshot",
+        "date": "2026-12-10",
         "count": 40,
-        "path": "data/raw/2026-11-30/eli-lilly.json.gz"
+        "path": "data/raw/2026-12-10/eli-lilly.json.gz"
       },
       "secondary": {
         "provider": "Headcount Labs",
-        "state": "authorization_required"
+        "state": "standby"
       }
     },
     {
@@ -289,9 +289,9 @@
       "primary_ok": true,
       "cache": {
         "state": "saved_snapshot",
-        "date": "2026-12-08",
-        "count": 5805,
-        "path": "data/raw/2026-12-08/aecom.json.gz"
+        "date": "2026-12-10",
+        "count": 5837,
+        "path": "data/raw/2026-12-10/aecom.json.gz"
       },
       "secondary": {
         "provider": "Headcount Labs",
@@ -303,9 +303,9 @@
       "primary_ok": true,
       "cache": {
         "state": "saved_snapshot",
-        "date": "2026-12-08",
+        "date": "2026-12-10",
         "count": 355,
-        "path": "data/raw/2026-12-08/western-digital.json.gz"
+        "path": "data/raw/2026-12-10/western-digital.json.gz"
       },
       "secondary": {
         "provider": "Headcount Labs",
@@ -328,9 +328,9 @@
       "primary_ok": true,
       "cache": {
         "state": "saved_snapshot",
-        "date": "2026-12-08",
-        "count": 403,
-        "path": "data/raw/2026-12-08/doordash.json.gz"
+        "date": "2026-12-10",
+        "count": 401,
+        "path": "data/raw/2026-12-10/doordash.json.gz"
       },
       "secondary": {
         "provider": "Headcount Labs",
@@ -342,9 +342,9 @@
       "primary_ok": true,
       "cache": {
         "state": "saved_snapshot",
-        "date": "2026-12-08",
-        "count": 178,
-        "path": "data/raw/2026-12-08/robinhood.json.gz"
+        "date": "2026-12-10",
+        "count": 184,
+        "path": "data/raw/2026-12-10/robinhood.json.gz"
       },
       "secondary": {
         "provider": "Headcount Labs",

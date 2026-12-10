@@ -1,23 +1,30 @@
 {
-  "run_time": "2026-12-08T21:58:04.170775Z",
+  "run_time": "2026-12-10T00:57:36.505458Z",
   "first_run_date": "2026-11-04",
-  "days_with_success": 31,
-  "open": 15166,
-  "new_today": 163,
-  "removed_today": 154,
+  "days_with_success": 32,
+  "open": 15202,
+  "new_today": 367,
+  "removed_today": 333,
   "sources": [
     {
       "name": "DoorDash",
       "ats": "greenhouse",
       "ok": true,
-      "count": 403,
+      "count": 401,
       "attempted": true
     },
     {
       "name": "Robinhood",
       "ats": "greenhouse",
       "ok": true,
-      "count": 178,
+      "count": 184,
+      "attempted": true
+    },
+    {
+      "name": "Western Digital",
+      "ats": "smartrecruiters",
+      "ok": true,
+      "count": 355,
       "attempted": true
     },
     {
@@ -32,60 +39,33 @@
       "name": "AECOM",
       "ats": "smartrecruiters",
       "ok": true,
-      "count": 5805,
+      "count": 5837,
       "attempted": true
-    },
-    {
-      "name": "Western Digital",
-      "ats": "smartrecruiters",
-      "ok": true,
-      "count": 355,
-      "attempted": true
-    },
-    {
-      "name": "3M",
-      "ats": "workday",
-      "ok": false,
-      "count": 0,
-      "attempted": true,
-      "error": "HTTP 429: workday rate limited; remaining requests for this provider deferred to a later scheduled collection (Retry-After 90s)",
-      "error_code": "rate_limited"
-    },
-    {
-      "name": "Pfizer",
-      "ats": "workday",
-      "ok": false,
-      "count": 0,
-      "attempted": true,
-      "error": "HTTP 429: workday rate limited; remaining requests for this provider deferred to a later scheduled collection (Retry-After 90s)",
-      "error_code": "rate_limited"
     },
     {
       "name": "Eli Lilly",
       "ats": "workday",
-      "ok": false,
-      "count": 0,
-      "attempted": false,
-      "error_code": "deferred",
-      "error": "workday request budget exhausted after 429; not attempted"
+      "ok": true,
+      "count": 40,
+      "attempted": true
     },
     {
       "name": "Bristol Myers Squibb",
       "ats": "workday",
       "ok": false,
       "count": 0,
-      "attempted": false,
-      "error_code": "deferred",
-      "error": "workday request budget exhausted after 429; not attempted"
+      "attempted": true,
+      "error": "HTTP 429: workday rate limited; remaining requests for this provider deferred to a later scheduled collection (Retry-After 90s)",
+      "error_code": "rate_limited"
     },
     {
       "name": "Gilead Sciences",
       "ats": "workday",
       "ok": false,
       "count": 0,
-      "attempted": false,
-      "error_code": "deferred",
-      "error": "workday request budget exhausted after 429; not attempted"
+      "attempted": true,
+      "error": "HTTP 429: workday rate limited; remaining requests for this provider deferred to a later scheduled collection (Retry-After 90s)",
+      "error_code": "rate_limited"
     },
     {
       "name": "Caterpillar",
@@ -215,6 +195,24 @@
     },
     {
       "name": "Rockwell Automation",
+      "ats": "workday",
+      "ok": false,
+      "count": 0,
+      "attempted": false,
+      "error_code": "deferred",
+      "error": "workday request budget exhausted after 429; not attempted"
+    },
+    {
+      "name": "3M",
+      "ats": "workday",
+      "ok": false,
+      "count": 0,
+      "attempted": false,
+      "error_code": "deferred",
+      "error": "workday request budget exhausted after 429; not attempted"
+    },
+    {
+      "name": "Pfizer",
       "ats": "workday",
       "ok": false,
       "count": 0,
