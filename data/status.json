@@ -1,30 +1,23 @@
 {
-  "run_time": "2026-12-10T00:57:36.505458Z",
+  "run_time": "2026-12-11T03:35:59.943881Z",
   "first_run_date": "2026-11-04",
-  "days_with_success": 32,
-  "open": 15202,
-  "new_today": 367,
-  "removed_today": 333,
+  "days_with_success": 33,
+  "open": 15291,
+  "new_today": 426,
+  "removed_today": 339,
   "sources": [
-    {
-      "name": "DoorDash",
-      "ats": "greenhouse",
-      "ok": true,
-      "count": 401,
-      "attempted": true
-    },
     {
       "name": "Robinhood",
       "ats": "greenhouse",
       "ok": true,
-      "count": 184,
+      "count": 188,
       "attempted": true
     },
     {
-      "name": "Western Digital",
-      "ats": "smartrecruiters",
+      "name": "DoorDash",
+      "ats": "greenhouse",
       "ok": true,
-      "count": 355,
+      "count": 405,
       "attempted": true
     },
     {
@@ -39,24 +32,22 @@
       "name": "AECOM",
       "ats": "smartrecruiters",
       "ok": true,
-      "count": 5837,
+      "count": 5911,
       "attempted": true
     },
     {
-      "name": "Eli Lilly",
-      "ats": "workday",
+      "name": "Western Digital",
+      "ats": "smartrecruiters",
       "ok": true,
-      "count": 40,
+      "count": 362,
       "attempted": true
     },
     {
       "name": "Bristol Myers Squibb",
       "ats": "workday",
-      "ok": false,
-      "count": 0,
-      "attempted": true,
-      "error": "HTTP 429: workday rate limited; remaining requests for this provider deferred to a later scheduled collection (Retry-After 90s)",
-      "error_code": "rate_limited"
+      "ok": true,
+      "count": 40,
+      "attempted": true
     },
     {
       "name": "Gilead Sciences",
@@ -72,9 +63,9 @@
       "ats": "workday",
       "ok": false,
       "count": 0,
-      "attempted": false,
-      "error_code": "deferred",
-      "error": "workday request budget exhausted after 429; not attempted"
+      "attempted": true,
+      "error": "HTTP 429: workday rate limited; remaining requests for this provider deferred to a later scheduled collection (Retry-After 90s)",
+      "error_code": "rate_limited"
     },
     {
       "name": "Walmart",
@@ -213,6 +204,15 @@
     },
     {
       "name": "Pfizer",
+      "ats": "workday",
+      "ok": false,
+      "count": 0,
+      "attempted": false,
+      "error_code": "deferred",
+      "error": "workday request budget exhausted after 429; not attempted"
+    },
+    {
+      "name": "Eli Lilly",
       "ats": "workday",
       "ok": false,
       "count": 0,
