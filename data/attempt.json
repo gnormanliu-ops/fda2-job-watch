@@ -1,6 +1,13 @@
 {
-  "run_time": "2026-12-11T03:35:59.943881Z",
+  "run_time": "2026-12-12T03:27:51.769957Z",
   "sources": [
+    {
+      "name": "DoorDash",
+      "ats": "greenhouse",
+      "ok": true,
+      "count": 401,
+      "attempted": true
+    },
     {
       "name": "Robinhood",
       "ats": "greenhouse",
@@ -9,10 +16,17 @@
       "attempted": true
     },
     {
-      "name": "DoorDash",
-      "ats": "greenhouse",
+      "name": "AECOM",
+      "ats": "smartrecruiters",
       "ok": true,
-      "count": 405,
+      "count": 5946,
+      "attempted": true
+    },
+    {
+      "name": "Western Digital",
+      "ats": "smartrecruiters",
+      "ok": true,
+      "count": 360,
       "attempted": true
     },
     {
@@ -22,27 +36,6 @@
       "count": 0,
       "attempted": true,
       "error": "Candidate returned zero jobs; no initial snapshot saved"
-    },
-    {
-      "name": "AECOM",
-      "ats": "smartrecruiters",
-      "ok": true,
-      "count": 5911,
-      "attempted": true
-    },
-    {
-      "name": "Western Digital",
-      "ats": "smartrecruiters",
-      "ok": true,
-      "count": 362,
-      "attempted": true
-    },
-    {
-      "name": "Bristol Myers Squibb",
-      "ats": "workday",
-      "ok": true,
-      "count": 40,
-      "attempted": true
     },
     {
       "name": "Gilead Sciences",
@@ -208,6 +201,15 @@
     },
     {
       "name": "Eli Lilly",
+      "ats": "workday",
+      "ok": false,
+      "count": 0,
+      "attempted": false,
+      "error_code": "deferred",
+      "error": "workday request budget exhausted after 429; not attempted"
+    },
+    {
+      "name": "Bristol Myers Squibb",
       "ats": "workday",
       "ok": false,
       "count": 0,
