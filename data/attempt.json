@@ -1,18 +1,32 @@
 {
-  "run_time": "2026-12-14T01:59:49.216988Z",
+  "run_time": "2026-12-15T07:44:57.469769Z",
   "sources": [
-    {
-      "name": "DoorDash",
-      "ats": "greenhouse",
-      "ok": true,
-      "count": 400,
-      "attempted": true
-    },
     {
       "name": "Robinhood",
       "ats": "greenhouse",
       "ok": true,
-      "count": 181,
+      "count": 187,
+      "attempted": true
+    },
+    {
+      "name": "DoorDash",
+      "ats": "greenhouse",
+      "ok": true,
+      "count": 396,
+      "attempted": true
+    },
+    {
+      "name": "AECOM",
+      "ats": "smartrecruiters",
+      "ok": true,
+      "count": 5914,
+      "attempted": true
+    },
+    {
+      "name": "Western Digital",
+      "ats": "smartrecruiters",
+      "ok": true,
+      "count": 357,
       "attempted": true
     },
     {
@@ -22,29 +36,6 @@
       "count": 0,
       "attempted": true,
       "error": "Candidate returned zero jobs; no initial snapshot saved"
-    },
-    {
-      "name": "AECOM",
-      "ats": "smartrecruiters",
-      "ok": true,
-      "count": 5909,
-      "attempted": true
-    },
-    {
-      "name": "Western Digital",
-      "ats": "smartrecruiters",
-      "ok": true,
-      "count": 358,
-      "attempted": true
-    },
-    {
-      "name": "Walmart",
-      "ats": "workday",
-      "ok": false,
-      "count": 0,
-      "attempted": true,
-      "error": "HTTP 429: workday rate limited; remaining requests for this provider deferred to a later scheduled collection (Retry-After 90s)",
-      "error_code": "rate_limited"
     },
     {
       "name": "UPS",
@@ -60,9 +51,9 @@
       "ats": "workday",
       "ok": false,
       "count": 0,
-      "attempted": false,
-      "error_code": "deferred",
-      "error": "workday request budget exhausted after 429; not attempted"
+      "attempted": true,
+      "error": "HTTP 429: workday rate limited; remaining requests for this provider deferred to a later scheduled collection (Retry-After 90s)",
+      "error_code": "rate_limited"
     },
     {
       "name": "CVS Health",
@@ -210,6 +201,15 @@
     },
     {
       "name": "Caterpillar",
+      "ats": "workday",
+      "ok": false,
+      "count": 0,
+      "attempted": false,
+      "error_code": "deferred",
+      "error": "workday request budget exhausted after 429; not attempted"
+    },
+    {
+      "name": "Walmart",
       "ats": "workday",
       "ok": false,
       "count": 0,
