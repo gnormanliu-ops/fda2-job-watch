@@ -1,37 +1,30 @@
 {
-  "run_time": "2026-12-15T07:44:57.469769Z",
+  "run_time": "2026-12-16T04:46:37.574344Z",
   "first_run_date": "2026-11-04",
-  "days_with_success": 37,
-  "open": 15279,
-  "new_today": 199,
-  "removed_today": 201,
+  "days_with_success": 38,
+  "open": 15277,
+  "new_today": 151,
+  "removed_today": 154,
   "sources": [
-    {
-      "name": "Robinhood",
-      "ats": "greenhouse",
-      "ok": true,
-      "count": 187,
-      "attempted": true
-    },
     {
       "name": "DoorDash",
       "ats": "greenhouse",
       "ok": true,
-      "count": 396,
+      "count": 394,
       "attempted": true
     },
     {
-      "name": "AECOM",
-      "ats": "smartrecruiters",
+      "name": "Robinhood",
+      "ats": "greenhouse",
       "ok": true,
-      "count": 5914,
+      "count": 186,
       "attempted": true
     },
     {
       "name": "Western Digital",
       "ats": "smartrecruiters",
       "ok": true,
-      "count": 357,
+      "count": 354,
       "attempted": true
     },
     {
@@ -43,13 +36,11 @@
       "error": "Candidate returned zero jobs; no initial snapshot saved"
     },
     {
-      "name": "UPS",
-      "ats": "workday",
-      "ok": false,
-      "count": 0,
-      "attempted": true,
-      "error": "HTTP 429: workday rate limited; remaining requests for this provider deferred to a later scheduled collection (Retry-After 90s)",
-      "error_code": "rate_limited"
+      "name": "AECOM",
+      "ats": "smartrecruiters",
+      "ok": true,
+      "count": 5918,
+      "attempted": true
     },
     {
       "name": "Target",
@@ -65,9 +56,9 @@
       "ats": "workday",
       "ok": false,
       "count": 0,
-      "attempted": false,
-      "error_code": "deferred",
-      "error": "workday request budget exhausted after 429; not attempted"
+      "attempted": true,
+      "error": "HTTP 429: workday rate limited; remaining requests for this provider deferred to a later scheduled collection (Retry-After 90s)",
+      "error_code": "rate_limited"
     },
     {
       "name": "Capital One",
@@ -215,6 +206,15 @@
     },
     {
       "name": "Walmart",
+      "ats": "workday",
+      "ok": false,
+      "count": 0,
+      "attempted": false,
+      "error_code": "deferred",
+      "error": "workday request budget exhausted after 429; not attempted"
+    },
+    {
+      "name": "UPS",
       "ats": "workday",
       "ok": false,
       "count": 0,
