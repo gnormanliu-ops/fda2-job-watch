@@ -1,5 +1,5 @@
 {
-  "run_time": "2026-12-16T04:50:42.002286+00:00",
+  "run_time": "2026-12-16T20:00:49.378892+00:00",
   "scope": "Supplementary only; excluded from official statistics",
   "attribution": "Job data: Headcount Labs (https://headcountlabs.com), ODbL 1.0. Job descriptions belong to their employers. Location data \u00a9 OpenStreetMap contributors and Overture Maps.",
   "license": "https://headcountlabs.com/license/",
@@ -290,7 +290,7 @@
       "cache": {
         "state": "saved_snapshot",
         "date": "2026-12-16",
-        "count": 5918,
+        "count": 5891,
         "path": "data/raw/2026-12-16/aecom.json.gz"
       },
       "secondary": {
@@ -304,7 +304,7 @@
       "cache": {
         "state": "saved_snapshot",
         "date": "2026-12-16",
-        "count": 354,
+        "count": 352,
         "path": "data/raw/2026-12-16/western-digital.json.gz"
       },
       "secondary": {
@@ -329,7 +329,7 @@
       "cache": {
         "state": "saved_snapshot",
         "date": "2026-12-16",
-        "count": 394,
+        "count": 400,
         "path": "data/raw/2026-12-16/doordash.json.gz"
       },
       "secondary": {
@@ -343,7 +343,7 @@
       "cache": {
         "state": "saved_snapshot",
         "date": "2026-12-16",
-        "count": 186,
+        "count": 187,
         "path": "data/raw/2026-12-16/robinhood.json.gz"
       },
       "secondary": {
