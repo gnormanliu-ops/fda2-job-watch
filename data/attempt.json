@@ -1,25 +1,18 @@
 {
-  "run_time": "2026-12-16T19:56:46.005478Z",
+  "run_time": "2026-12-17T16:40:50.253433Z",
   "sources": [
-    {
-      "name": "DoorDash",
-      "ats": "greenhouse",
-      "ok": true,
-      "count": 400,
-      "attempted": true
-    },
     {
       "name": "Robinhood",
       "ats": "greenhouse",
       "ok": true,
-      "count": 187,
+      "count": 214,
       "attempted": true
     },
     {
-      "name": "Western Digital",
-      "ats": "smartrecruiters",
+      "name": "DoorDash",
+      "ats": "greenhouse",
       "ok": true,
-      "count": 352,
+      "count": 403,
       "attempted": true
     },
     {
@@ -33,18 +26,17 @@
     {
       "name": "AECOM",
       "ats": "smartrecruiters",
-      "ok": true,
-      "count": 5891,
-      "attempted": true
-    },
-    {
-      "name": "Target",
-      "ats": "workday",
       "ok": false,
       "count": 0,
       "attempted": true,
-      "error": "HTTP 429: workday rate limited; remaining requests for this provider deferred to a later scheduled collection (Retry-After 90s)",
-      "error_code": "rate_limited"
+      "error": "SmartRecruiters total changed during paging"
+    },
+    {
+      "name": "Western Digital",
+      "ats": "smartrecruiters",
+      "ok": true,
+      "count": 357,
+      "attempted": true
     },
     {
       "name": "CVS Health",
@@ -58,20 +50,18 @@
     {
       "name": "Capital One",
       "ats": "workday",
-      "ok": false,
-      "count": 0,
-      "attempted": false,
-      "error_code": "deferred",
-      "error": "workday request budget exhausted after 429; not attempted"
+      "ok": true,
+      "count": 2074,
+      "attempted": true
     },
     {
       "name": "Mastercard",
       "ats": "workday",
       "ok": false,
       "count": 0,
-      "attempted": false,
-      "error_code": "deferred",
-      "error": "workday request budget exhausted after 429; not attempted"
+      "attempted": true,
+      "error": "HTTP 429: workday rate limited; remaining requests for this provider deferred to a later scheduled collection (Retry-After 90s)",
+      "error_code": "rate_limited"
     },
     {
       "name": "Boeing",
@@ -210,6 +200,15 @@
     },
     {
       "name": "UPS",
+      "ats": "workday",
+      "ok": false,
+      "count": 0,
+      "attempted": false,
+      "error_code": "deferred",
+      "error": "workday request budget exhausted after 429; not attempted"
+    },
+    {
+      "name": "Target",
       "ats": "workday",
       "ok": false,
       "count": 0,
