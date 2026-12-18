@@ -1,18 +1,11 @@
 {
-  "run_time": "2026-12-17T16:40:50.253433Z",
+  "run_time": "2026-12-18T16:21:22.260128Z",
   "first_run_date": "2026-11-04",
-  "days_with_success": 39,
-  "open": 15330,
-  "new_today": 838,
-  "removed_today": 806,
+  "days_with_success": 40,
+  "open": 15322,
+  "new_today": 110,
+  "removed_today": 136,
   "sources": [
-    {
-      "name": "Robinhood",
-      "ats": "greenhouse",
-      "ok": true,
-      "count": 214,
-      "attempted": true
-    },
     {
       "name": "DoorDash",
       "ats": "greenhouse",
@@ -21,12 +14,11 @@
       "attempted": true
     },
     {
-      "name": "Sandisk",
-      "ats": "smartrecruiters",
-      "ok": false,
-      "count": 0,
-      "attempted": true,
-      "error": "Candidate returned zero jobs; no initial snapshot saved"
+      "name": "Robinhood",
+      "ats": "greenhouse",
+      "ok": true,
+      "count": 214,
+      "attempted": true
     },
     {
       "name": "AECOM",
@@ -40,23 +32,22 @@
       "name": "Western Digital",
       "ats": "smartrecruiters",
       "ok": true,
-      "count": 357,
+      "count": 368,
       "attempted": true
     },
     {
-      "name": "CVS Health",
-      "ats": "workday",
+      "name": "Sandisk",
+      "ats": "smartrecruiters",
       "ok": false,
       "count": 0,
       "attempted": true,
-      "error": "HTTP 429: workday rate limited; remaining requests for this provider deferred to a later scheduled collection (Retry-After 90s)",
-      "error_code": "rate_limited"
+      "error": "Candidate returned zero jobs; no initial snapshot saved"
     },
     {
       "name": "Capital One",
       "ats": "workday",
       "ok": true,
-      "count": 2074,
+      "count": 2056,
       "attempted": true
     },
     {
@@ -71,20 +62,18 @@
     {
       "name": "Boeing",
       "ats": "workday",
-      "ok": false,
-      "count": 0,
-      "attempted": false,
-      "error_code": "deferred",
-      "error": "workday request budget exhausted after 429; not attempted"
+      "ok": true,
+      "count": 40,
+      "attempted": true
     },
     {
       "name": "GE Aerospace",
       "ats": "workday",
       "ok": false,
       "count": 0,
-      "attempted": false,
-      "error_code": "deferred",
-      "error": "workday request budget exhausted after 429; not attempted"
+      "attempted": true,
+      "error": "HTTP 429: workday rate limited; remaining requests for this provider deferred to a later scheduled collection (Retry-After 90s)",
+      "error_code": "rate_limited"
     },
     {
       "name": "GE Vernova",
@@ -214,6 +203,15 @@
     },
     {
       "name": "Target",
+      "ats": "workday",
+      "ok": false,
+      "count": 0,
+      "attempted": false,
+      "error_code": "deferred",
+      "error": "workday request budget exhausted after 429; not attempted"
+    },
+    {
+      "name": "CVS Health",
       "ats": "workday",
       "ok": false,
       "count": 0,
