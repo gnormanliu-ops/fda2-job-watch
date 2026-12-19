@@ -1,18 +1,11 @@
 {
-  "run_time": "2026-12-18T16:21:22.260128Z",
+  "run_time": "2026-12-19T15:29:30.103192Z",
   "first_run_date": "2026-11-04",
-  "days_with_success": 40,
-  "open": 15322,
-  "new_today": 110,
-  "removed_today": 136,
+  "days_with_success": 41,
+  "open": 15377,
+  "new_today": 603,
+  "removed_today": 551,
   "sources": [
-    {
-      "name": "DoorDash",
-      "ats": "greenhouse",
-      "ok": true,
-      "count": 403,
-      "attempted": true
-    },
     {
       "name": "Robinhood",
       "ats": "greenhouse",
@@ -21,18 +14,17 @@
       "attempted": true
     },
     {
-      "name": "AECOM",
-      "ats": "smartrecruiters",
-      "ok": false,
-      "count": 0,
-      "attempted": true,
-      "error": "SmartRecruiters total changed during paging"
+      "name": "DoorDash",
+      "ats": "greenhouse",
+      "ok": true,
+      "count": 389,
+      "attempted": true
     },
     {
       "name": "Western Digital",
       "ats": "smartrecruiters",
       "ok": true,
-      "count": 368,
+      "count": 371,
       "attempted": true
     },
     {
@@ -44,27 +36,27 @@
       "error": "Candidate returned zero jobs; no initial snapshot saved"
     },
     {
-      "name": "Capital One",
-      "ats": "workday",
+      "name": "AECOM",
+      "ats": "smartrecruiters",
       "ok": true,
-      "count": 2056,
+      "count": 5984,
       "attempted": true
     },
     {
       "name": "Mastercard",
+      "ats": "workday",
+      "ok": true,
+      "count": 40,
+      "attempted": true
+    },
+    {
+      "name": "Boeing",
       "ats": "workday",
       "ok": false,
       "count": 0,
       "attempted": true,
       "error": "HTTP 429: workday rate limited; remaining requests for this provider deferred to a later scheduled collection (Retry-After 90s)",
       "error_code": "rate_limited"
-    },
-    {
-      "name": "Boeing",
-      "ats": "workday",
-      "ok": true,
-      "count": 40,
-      "attempted": true
     },
     {
       "name": "GE Aerospace",
@@ -212,6 +204,15 @@
     },
     {
       "name": "CVS Health",
+      "ats": "workday",
+      "ok": false,
+      "count": 0,
+      "attempted": false,
+      "error_code": "deferred",
+      "error": "workday request budget exhausted after 429; not attempted"
+    },
+    {
+      "name": "Capital One",
       "ats": "workday",
       "ok": false,
       "count": 0,

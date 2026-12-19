@@ -1,21 +1,21 @@
 {
-  "run_time": "2026-12-18T16:27:59.709978+00:00",
+  "run_time": "2026-12-19T15:35:06.720582+00:00",
   "scope": "Supplementary only; excluded from official statistics",
   "attribution": "Job data: Headcount Labs (https://headcountlabs.com), ODbL 1.0. Job descriptions belong to their employers. Location data \u00a9 OpenStreetMap contributors and Overture Maps.",
   "license": "https://headcountlabs.com/license/",
   "sources": [
     {
       "name": "Boeing",
-      "primary_ok": true,
+      "primary_ok": false,
       "cache": {
-        "state": "saved_snapshot",
+        "state": "historical_only",
         "date": "2026-12-18",
         "count": 40,
         "path": "data/raw/2026-12-18/boeing.json.gz"
       },
       "secondary": {
         "provider": "Headcount Labs",
-        "state": "standby"
+        "state": "authorization_required"
       }
     },
     {
@@ -258,12 +258,26 @@
     },
     {
       "name": "Capital One",
-      "primary_ok": true,
+      "primary_ok": false,
       "cache": {
-        "state": "saved_snapshot",
+        "state": "historical_only",
         "date": "2026-12-18",
         "count": 2056,
         "path": "data/raw/2026-12-18/capital-one.json.gz"
+      },
+      "secondary": {
+        "provider": "Headcount Labs",
+        "state": "authorization_required"
+      }
+    },
+    {
+      "name": "Mastercard",
+      "primary_ok": true,
+      "cache": {
+        "state": "saved_snapshot",
+        "date": "2026-12-19",
+        "count": 40,
+        "path": "data/raw/2026-12-19/mastercard.json.gz"
       },
       "secondary": {
         "provider": "Headcount Labs",
@@ -271,31 +285,17 @@
       }
     },
     {
-      "name": "Mastercard",
-      "primary_ok": false,
-      "cache": {
-        "state": "historical_only",
-        "date": "2026-11-15",
-        "count": 40,
-        "path": "data/raw/2026-11-15/mastercard.json.gz"
-      },
-      "secondary": {
-        "provider": "Headcount Labs",
-        "state": "authorization_required"
-      }
-    },
-    {
       "name": "AECOM",
-      "primary_ok": false,
+      "primary_ok": true,
       "cache": {
-        "state": "historical_only",
-        "date": "2026-12-16",
-        "count": 5918,
-        "path": "data/raw/2026-12-16/aecom.json.gz"
+        "state": "saved_snapshot",
+        "date": "2026-12-19",
+        "count": 5984,
+        "path": "data/raw/2026-12-19/aecom.json.gz"
       },
       "secondary": {
         "provider": "Headcount Labs",
-        "state": "authorization_required"
+        "state": "standby"
       }
     },
     {
@@ -303,9 +303,9 @@
       "primary_ok": true,
       "cache": {
         "state": "saved_snapshot",
-        "date": "2026-12-18",
-        "count": 368,
-        "path": "data/raw/2026-12-18/western-digital.json.gz"
+        "date": "2026-12-19",
+        "count": 371,
+        "path": "data/raw/2026-12-19/western-digital.json.gz"
       },
       "secondary": {
         "provider": "Headcount Labs",
@@ -328,9 +328,9 @@
       "primary_ok": true,
       "cache": {
         "state": "saved_snapshot",
-        "date": "2026-12-18",
-        "count": 403,
-        "path": "data/raw/2026-12-18/doordash.json.gz"
+        "date": "2026-12-19",
+        "count": 389,
+        "path": "data/raw/2026-12-19/doordash.json.gz"
       },
       "secondary": {
         "provider": "Headcount Labs",
@@ -342,9 +342,9 @@
       "primary_ok": true,
       "cache": {
         "state": "saved_snapshot",
-        "date": "2026-12-18",
+        "date": "2026-12-19",
         "count": 214,
-        "path": "data/raw/2026-12-18/robinhood.json.gz"
+        "path": "data/raw/2026-12-19/robinhood.json.gz"
       },
       "secondary": {
         "provider": "Headcount Labs",
