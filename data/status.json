@@ -1,11 +1,18 @@
 {
-  "run_time": "2026-12-20T15:42:59.345312Z",
+  "run_time": "2026-12-21T19:50:53.781766Z",
   "first_run_date": "2026-11-04",
-  "days_with_success": 42,
-  "open": 15372,
-  "new_today": 1,
-  "removed_today": 7,
+  "days_with_success": 43,
+  "open": 15399,
+  "new_today": 151,
+  "removed_today": 126,
   "sources": [
+    {
+      "name": "Robinhood",
+      "ats": "greenhouse",
+      "ok": true,
+      "count": 214,
+      "attempted": true
+    },
     {
       "name": "DoorDash",
       "ats": "greenhouse",
@@ -14,10 +21,17 @@
       "attempted": true
     },
     {
-      "name": "Robinhood",
-      "ats": "greenhouse",
+      "name": "AECOM",
+      "ats": "smartrecruiters",
       "ok": true,
-      "count": 215,
+      "count": 6010,
+      "attempted": true
+    },
+    {
+      "name": "Western Digital",
+      "ats": "smartrecruiters",
+      "ok": true,
+      "count": 368,
       "attempted": true
     },
     {
@@ -27,29 +41,6 @@
       "count": 0,
       "attempted": true,
       "error": "Candidate returned zero jobs; no initial snapshot saved"
-    },
-    {
-      "name": "AECOM",
-      "ats": "smartrecruiters",
-      "ok": true,
-      "count": 5979,
-      "attempted": true
-    },
-    {
-      "name": "Western Digital",
-      "ats": "smartrecruiters",
-      "ok": true,
-      "count": 371,
-      "attempted": true
-    },
-    {
-      "name": "Boeing",
-      "ats": "workday",
-      "ok": false,
-      "count": 0,
-      "attempted": true,
-      "error": "HTTP 429: workday rate limited; remaining requests for this provider deferred to a later scheduled collection (Retry-After 90s)",
-      "error_code": "rate_limited"
     },
     {
       "name": "GE Aerospace",
@@ -65,9 +56,9 @@
       "ats": "workday",
       "ok": false,
       "count": 0,
-      "attempted": false,
-      "error_code": "deferred",
-      "error": "workday request budget exhausted after 429; not attempted"
+      "attempted": true,
+      "error": "HTTP 429: workday rate limited; remaining requests for this provider deferred to a later scheduled collection (Retry-After 90s)",
+      "error_code": "rate_limited"
     },
     {
       "name": "General Motors",
@@ -215,6 +206,15 @@
     },
     {
       "name": "Mastercard",
+      "ats": "workday",
+      "ok": false,
+      "count": 0,
+      "attempted": false,
+      "error_code": "deferred",
+      "error": "workday request budget exhausted after 429; not attempted"
+    },
+    {
+      "name": "Boeing",
       "ats": "workday",
       "ok": false,
       "count": 0,
