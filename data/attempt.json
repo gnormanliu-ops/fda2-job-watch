@@ -1,25 +1,18 @@
 {
-  "run_time": "2026-12-22T17:35:45.799835Z",
+  "run_time": "2026-12-23T17:25:24.443115Z",
   "sources": [
-    {
-      "name": "DoorDash",
-      "ats": "greenhouse",
-      "ok": true,
-      "count": 393,
-      "attempted": true
-    },
     {
       "name": "Robinhood",
       "ats": "greenhouse",
       "ok": true,
-      "count": 217,
+      "count": 219,
       "attempted": true
     },
     {
-      "name": "Western Digital",
-      "ats": "smartrecruiters",
+      "name": "DoorDash",
+      "ats": "greenhouse",
       "ok": true,
-      "count": 364,
+      "count": 392,
       "attempted": true
     },
     {
@@ -34,17 +27,15 @@
       "name": "AECOM",
       "ats": "smartrecruiters",
       "ok": true,
-      "count": 6039,
+      "count": 6141,
       "attempted": true
     },
     {
-      "name": "GE Vernova",
-      "ats": "workday",
-      "ok": false,
-      "count": 0,
-      "attempted": true,
-      "error": "HTTP 429: workday rate limited; remaining requests for this provider deferred to a later scheduled collection (Retry-After 90s)",
-      "error_code": "rate_limited"
+      "name": "Western Digital",
+      "ats": "smartrecruiters",
+      "ok": true,
+      "count": 356,
+      "attempted": true
     },
     {
       "name": "General Motors",
@@ -60,9 +51,9 @@
       "ats": "workday",
       "ok": false,
       "count": 0,
-      "attempted": false,
-      "error_code": "deferred",
-      "error": "workday request budget exhausted after 429; not attempted"
+      "attempted": true,
+      "error": "HTTP 429: workday rate limited; remaining requests for this provider deferred to a later scheduled collection (Retry-After 90s)",
+      "error_code": "rate_limited"
     },
     {
       "name": "Micron Technology",
@@ -210,6 +201,15 @@
     },
     {
       "name": "GE Aerospace",
+      "ats": "workday",
+      "ok": false,
+      "count": 0,
+      "attempted": false,
+      "error_code": "deferred",
+      "error": "workday request budget exhausted after 429; not attempted"
+    },
+    {
+      "name": "GE Vernova",
       "ats": "workday",
       "ok": false,
       "count": 0,
