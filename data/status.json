@@ -1,18 +1,11 @@
 {
-  "run_time": "2026-12-24T17:19:53.292889Z",
+  "run_time": "2026-12-25T17:15:48.451340Z",
   "first_run_date": "2026-11-04",
-  "days_with_success": 46,
-  "open": 15567,
-  "new_today": 92,
-  "removed_today": 52,
+  "days_with_success": 47,
+  "open": 15593,
+  "new_today": 41,
+  "removed_today": 15,
   "sources": [
-    {
-      "name": "DoorDash",
-      "ats": "greenhouse",
-      "ok": true,
-      "count": 394,
-      "attempted": true
-    },
     {
       "name": "Robinhood",
       "ats": "greenhouse",
@@ -21,10 +14,10 @@
       "attempted": true
     },
     {
-      "name": "AECOM",
-      "ats": "smartrecruiters",
+      "name": "DoorDash",
+      "ats": "greenhouse",
       "ok": true,
-      "count": 6181,
+      "count": 395,
       "attempted": true
     },
     {
@@ -43,13 +36,11 @@
       "error": "Candidate returned zero jobs; no initial snapshot saved"
     },
     {
-      "name": "Applied Materials",
-      "ats": "workday",
-      "ok": false,
-      "count": 0,
-      "attempted": true,
-      "error": "HTTP 429: workday rate limited; remaining requests for this provider deferred to a later scheduled collection (Retry-After 90s)",
-      "error_code": "rate_limited"
+      "name": "AECOM",
+      "ats": "smartrecruiters",
+      "ok": true,
+      "count": 6206,
+      "attempted": true
     },
     {
       "name": "Micron Technology",
@@ -65,9 +56,9 @@
       "ats": "workday",
       "ok": false,
       "count": 0,
-      "attempted": false,
-      "error_code": "deferred",
-      "error": "workday request budget exhausted after 429; not attempted"
+      "attempted": true,
+      "error": "HTTP 429: workday rate limited; remaining requests for this provider deferred to a later scheduled collection (Retry-After 90s)",
+      "error_code": "rate_limited"
     },
     {
       "name": "Rockwell Automation",
@@ -215,6 +206,15 @@
     },
     {
       "name": "General Motors",
+      "ats": "workday",
+      "ok": false,
+      "count": 0,
+      "attempted": false,
+      "error_code": "deferred",
+      "error": "workday request budget exhausted after 429; not attempted"
+    },
+    {
+      "name": "Applied Materials",
       "ats": "workday",
       "ok": false,
       "count": 0,
