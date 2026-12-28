@@ -1,5 +1,5 @@
 {
-  "run_time": "2026-12-27T17:03:41.745774+00:00",
+  "run_time": "2026-12-28T20:56:38.820095+00:00",
   "scope": "Supplementary only; excluded from official statistics",
   "attribution": "Job data: Headcount Labs (https://headcountlabs.com), ODbL 1.0. Job descriptions belong to their employers. Location data \u00a9 OpenStreetMap contributors and Overture Maps.",
   "license": "https://headcountlabs.com/license/",
@@ -289,9 +289,9 @@
       "primary_ok": true,
       "cache": {
         "state": "saved_snapshot",
-        "date": "2026-12-27",
-        "count": 6202,
-        "path": "data/raw/2026-12-27/aecom.json.gz"
+        "date": "2026-12-28",
+        "count": 6189,
+        "path": "data/raw/2026-12-28/aecom.json.gz"
       },
       "secondary": {
         "provider": "Headcount Labs",
@@ -303,9 +303,9 @@
       "primary_ok": true,
       "cache": {
         "state": "saved_snapshot",
-        "date": "2026-12-27",
-        "count": 355,
-        "path": "data/raw/2026-12-27/western-digital.json.gz"
+        "date": "2026-12-28",
+        "count": 354,
+        "path": "data/raw/2026-12-28/western-digital.json.gz"
       },
       "secondary": {
         "provider": "Headcount Labs",
@@ -328,9 +328,9 @@
       "primary_ok": true,
       "cache": {
         "state": "saved_snapshot",
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "count": 395,
-        "path": "data/raw/2026-12-27/doordash.json.gz"
+        "path": "data/raw/2026-12-28/doordash.json.gz"
       },
       "secondary": {
         "provider": "Headcount Labs",
@@ -342,9 +342,9 @@
       "primary_ok": true,
       "cache": {
         "state": "saved_snapshot",
-        "date": "2026-12-27",
-        "count": 218,
-        "path": "data/raw/2026-12-27/robinhood.json.gz"
+        "date": "2026-12-28",
+        "count": 215,
+        "path": "data/raw/2026-12-28/robinhood.json.gz"
       },
       "secondary": {
         "provider": "Headcount Labs",
