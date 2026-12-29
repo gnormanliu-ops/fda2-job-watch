@@ -1,25 +1,18 @@
 {
-  "run_time": "2026-12-28T20:52:32.337625Z",
+  "run_time": "2026-12-29T18:07:35.833483Z",
   "sources": [
-    {
-      "name": "DoorDash",
-      "ats": "greenhouse",
-      "ok": true,
-      "count": 395,
-      "attempted": true
-    },
     {
       "name": "Robinhood",
       "ats": "greenhouse",
       "ok": true,
-      "count": 215,
+      "count": 212,
       "attempted": true
     },
     {
-      "name": "Western Digital",
-      "ats": "smartrecruiters",
+      "name": "DoorDash",
+      "ats": "greenhouse",
       "ok": true,
-      "count": 354,
+      "count": 396,
       "attempted": true
     },
     {
@@ -34,17 +27,15 @@
       "name": "AECOM",
       "ats": "smartrecruiters",
       "ok": true,
-      "count": 6189,
+      "count": 6170,
       "attempted": true
     },
     {
-      "name": "3M",
-      "ats": "workday",
-      "ok": false,
-      "count": 0,
-      "attempted": true,
-      "error": "HTTP 429: workday rate limited; remaining requests for this provider deferred to a later scheduled collection (Retry-After 90s)",
-      "error_code": "rate_limited"
+      "name": "Western Digital",
+      "ats": "smartrecruiters",
+      "ok": true,
+      "count": 354,
+      "attempted": true
     },
     {
       "name": "Pfizer",
@@ -60,9 +51,9 @@
       "ats": "workday",
       "ok": false,
       "count": 0,
-      "attempted": false,
-      "error_code": "deferred",
-      "error": "workday request budget exhausted after 429; not attempted"
+      "attempted": true,
+      "error": "HTTP 429: workday rate limited; remaining requests for this provider deferred to a later scheduled collection (Retry-After 90s)",
+      "error_code": "rate_limited"
     },
     {
       "name": "Bristol Myers Squibb",
@@ -210,6 +201,15 @@
     },
     {
       "name": "Rockwell Automation",
+      "ats": "workday",
+      "ok": false,
+      "count": 0,
+      "attempted": false,
+      "error_code": "deferred",
+      "error": "workday request budget exhausted after 429; not attempted"
+    },
+    {
+      "name": "3M",
       "ats": "workday",
       "ok": false,
       "count": 0,
