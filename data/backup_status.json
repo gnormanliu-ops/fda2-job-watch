@@ -1,5 +1,5 @@
 {
-  "run_time": "2026-12-29T18:11:42.658089+00:00",
+  "run_time": "2026-12-30T17:48:46.263794+00:00",
   "scope": "Supplementary only; excluded from official statistics",
   "attribution": "Job data: Headcount Labs (https://headcountlabs.com), ODbL 1.0. Job descriptions belong to their employers. Location data \u00a9 OpenStreetMap contributors and Overture Maps.",
   "license": "https://headcountlabs.com/license/",
@@ -146,16 +146,16 @@
     },
     {
       "name": "Eli Lilly",
-      "primary_ok": false,
+      "primary_ok": true,
       "cache": {
-        "state": "historical_only",
-        "date": "2026-12-10",
+        "state": "saved_snapshot",
+        "date": "2026-12-30",
         "count": 40,
-        "path": "data/raw/2026-12-10/eli-lilly.json.gz"
+        "path": "data/raw/2026-12-30/eli-lilly.json.gz"
       },
       "secondary": {
         "provider": "Headcount Labs",
-        "state": "authorization_required"
+        "state": "standby"
       }
     },
     {
@@ -174,72 +174,72 @@
     },
     {
       "name": "Gilead Sciences",
-      "primary_ok": false,
+      "primary_ok": true,
       "cache": {
-        "state": "historical_only",
-        "date": "2026-11-15",
+        "state": "saved_snapshot",
+        "date": "2026-12-30",
         "count": 40,
-        "path": "data/raw/2026-11-15/gilead-sciences.json.gz"
+        "path": "data/raw/2026-12-30/gilead-sciences.json.gz"
       },
       "secondary": {
         "provider": "Headcount Labs",
-        "state": "authorization_required"
+        "state": "standby"
       }
     },
     {
       "name": "Caterpillar",
-      "primary_ok": false,
+      "primary_ok": true,
       "cache": {
-        "state": "historical_only",
-        "date": "2026-11-15",
+        "state": "saved_snapshot",
+        "date": "2026-12-30",
         "count": 40,
-        "path": "data/raw/2026-11-15/caterpillar.json.gz"
+        "path": "data/raw/2026-12-30/caterpillar.json.gz"
       },
       "secondary": {
         "provider": "Headcount Labs",
-        "state": "authorization_required"
+        "state": "standby"
       }
     },
     {
       "name": "Walmart",
-      "primary_ok": false,
+      "primary_ok": true,
       "cache": {
-        "state": "historical_only",
-        "date": "2026-11-16",
+        "state": "saved_snapshot",
+        "date": "2026-12-30",
         "count": 40,
-        "path": "data/raw/2026-11-16/walmart.json.gz"
+        "path": "data/raw/2026-12-30/walmart.json.gz"
       },
       "secondary": {
         "provider": "Headcount Labs",
-        "state": "authorization_required"
+        "state": "standby"
       }
     },
     {
       "name": "UPS",
-      "primary_ok": false,
+      "primary_ok": true,
       "cache": {
-        "state": "historical_only",
-        "date": "2026-11-15",
+        "state": "saved_snapshot",
+        "date": "2026-12-30",
         "count": 40,
-        "path": "data/raw/2026-11-15/ups.json.gz"
+        "path": "data/raw/2026-12-30/ups.json.gz"
       },
       "secondary": {
         "provider": "Headcount Labs",
-        "state": "authorization_required"
+        "state": "standby"
       }
     },
     {
       "name": "Target",
-      "primary_ok": false,
+      "primary_ok": true,
       "cache": {
-        "state": "historical_only",
-        "date": "2026-11-15",
-        "count": 40,
-        "path": "data/raw/2026-11-15/target.json.gz"
+        "state": "saved_snapshot",
+        "date": "2026-12-30",
+        "count": 34,
+        "path": "data/raw/2026-12-30/target.json.gz"
       },
       "secondary": {
         "provider": "Headcount Labs",
-        "state": "authorization_required"
+        "state": "standby"
       }
     },
     {
@@ -289,9 +289,9 @@
       "primary_ok": true,
       "cache": {
         "state": "saved_snapshot",
-        "date": "2026-12-29",
-        "count": 6170,
-        "path": "data/raw/2026-12-29/aecom.json.gz"
+        "date": "2026-12-30",
+        "count": 6179,
+        "path": "data/raw/2026-12-30/aecom.json.gz"
       },
       "secondary": {
         "provider": "Headcount Labs",
@@ -303,9 +303,9 @@
       "primary_ok": true,
       "cache": {
         "state": "saved_snapshot",
-        "date": "2026-12-29",
-        "count": 354,
-        "path": "data/raw/2026-12-29/western-digital.json.gz"
+        "date": "2026-12-30",
+        "count": 355,
+        "path": "data/raw/2026-12-30/western-digital.json.gz"
       },
       "secondary": {
         "provider": "Headcount Labs",
@@ -328,9 +328,9 @@
       "primary_ok": true,
       "cache": {
         "state": "saved_snapshot",
-        "date": "2026-12-29",
-        "count": 396,
-        "path": "data/raw/2026-12-29/doordash.json.gz"
+        "date": "2026-12-30",
+        "count": 395,
+        "path": "data/raw/2026-12-30/doordash.json.gz"
       },
       "secondary": {
         "provider": "Headcount Labs",
@@ -342,9 +342,9 @@
       "primary_ok": true,
       "cache": {
         "state": "saved_snapshot",
-        "date": "2026-12-29",
-        "count": 212,
-        "path": "data/raw/2026-12-29/robinhood.json.gz"
+        "date": "2026-12-30",
+        "count": 219,
+        "path": "data/raw/2026-12-30/robinhood.json.gz"
       },
       "secondary": {
         "provider": "Headcount Labs",
