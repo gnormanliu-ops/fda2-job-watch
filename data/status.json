@@ -1,18 +1,11 @@
 {
-  "run_time": "2027-01-01T18:17:59.944532Z",
+  "run_time": "2027-01-02T16:56:51.724401Z",
   "first_run_date": "2026-11-04",
-  "days_with_success": 54,
-  "open": 15518,
-  "new_today": 6,
-  "removed_today": 20,
+  "days_with_success": 55,
+  "open": 15495,
+  "new_today": 45,
+  "removed_today": 70,
   "sources": [
-    {
-      "name": "Robinhood",
-      "ats": "greenhouse",
-      "ok": true,
-      "count": 200,
-      "attempted": true
-    },
     {
       "name": "DoorDash",
       "ats": "greenhouse",
@@ -21,10 +14,10 @@
       "attempted": true
     },
     {
-      "name": "Western Digital",
-      "ats": "smartrecruiters",
+      "name": "Robinhood",
+      "ats": "greenhouse",
       "ok": true,
-      "count": 352,
+      "count": 201,
       "attempted": true
     },
     {
@@ -39,17 +32,15 @@
       "name": "AECOM",
       "ats": "smartrecruiters",
       "ok": true,
-      "count": 6159,
+      "count": 6133,
       "attempted": true
     },
     {
-      "name": "GE Aerospace",
-      "ats": "workday",
-      "ok": false,
-      "count": 0,
-      "attempted": true,
-      "error": "HTTP 429: workday rate limited; remaining requests for this provider deferred to a later scheduled collection (Retry-After 90s)",
-      "error_code": "rate_limited"
+      "name": "Western Digital",
+      "ats": "smartrecruiters",
+      "ok": true,
+      "count": 354,
+      "attempted": true
     },
     {
       "name": "GE Vernova",
@@ -63,20 +54,18 @@
     {
       "name": "General Motors",
       "ats": "workday",
-      "ok": false,
-      "count": 0,
-      "attempted": false,
-      "error_code": "deferred",
-      "error": "workday request budget exhausted after 429; not attempted"
+      "ok": true,
+      "count": 40,
+      "attempted": true
     },
     {
       "name": "Applied Materials",
       "ats": "workday",
       "ok": false,
       "count": 0,
-      "attempted": false,
-      "error_code": "deferred",
-      "error": "workday request budget exhausted after 429; not attempted"
+      "attempted": true,
+      "error": "HTTP 429: workday rate limited; remaining requests for this provider deferred to a later scheduled collection (Retry-After 90s)",
+      "error_code": "rate_limited"
     },
     {
       "name": "Micron Technology",
@@ -215,6 +204,15 @@
     },
     {
       "name": "Boeing",
+      "ats": "workday",
+      "ok": false,
+      "count": 0,
+      "attempted": false,
+      "error_code": "deferred",
+      "error": "workday request budget exhausted after 429; not attempted"
+    },
+    {
+      "name": "GE Aerospace",
       "ats": "workday",
       "ok": false,
       "count": 0,

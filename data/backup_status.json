@@ -1,5 +1,5 @@
 {
-  "run_time": "2027-01-01T18:22:06.156738+00:00",
+  "run_time": "2027-01-02T17:02:29.999862+00:00",
   "scope": "Supplementary only; excluded from official statistics",
   "attribution": "Job data: Headcount Labs (https://headcountlabs.com), ODbL 1.0. Job descriptions belong to their employers. Location data \u00a9 OpenStreetMap contributors and Overture Maps.",
   "license": "https://headcountlabs.com/license/",
@@ -48,16 +48,16 @@
     },
     {
       "name": "General Motors",
-      "primary_ok": false,
+      "primary_ok": true,
       "cache": {
-        "state": "historical_only",
-        "date": "2026-12-03",
+        "state": "saved_snapshot",
+        "date": "2027-01-02",
         "count": 40,
-        "path": "data/raw/2026-12-03/general-motors.json.gz"
+        "path": "data/raw/2027-01-02/general-motors.json.gz"
       },
       "secondary": {
         "provider": "Headcount Labs",
-        "state": "authorization_required"
+        "state": "standby"
       }
     },
     {
@@ -289,9 +289,9 @@
       "primary_ok": true,
       "cache": {
         "state": "saved_snapshot",
-        "date": "2027-01-01",
-        "count": 6159,
-        "path": "data/raw/2027-01-01/aecom.json.gz"
+        "date": "2027-01-02",
+        "count": 6133,
+        "path": "data/raw/2027-01-02/aecom.json.gz"
       },
       "secondary": {
         "provider": "Headcount Labs",
@@ -303,9 +303,9 @@
       "primary_ok": true,
       "cache": {
         "state": "saved_snapshot",
-        "date": "2027-01-01",
-        "count": 352,
-        "path": "data/raw/2027-01-01/western-digital.json.gz"
+        "date": "2027-01-02",
+        "count": 354,
+        "path": "data/raw/2027-01-02/western-digital.json.gz"
       },
       "secondary": {
         "provider": "Headcount Labs",
@@ -328,9 +328,9 @@
       "primary_ok": true,
       "cache": {
         "state": "saved_snapshot",
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "count": 394,
-        "path": "data/raw/2027-01-01/doordash.json.gz"
+        "path": "data/raw/2027-01-02/doordash.json.gz"
       },
       "secondary": {
         "provider": "Headcount Labs",
@@ -342,9 +342,9 @@
       "primary_ok": true,
       "cache": {
         "state": "saved_snapshot",
-        "date": "2027-01-01",
-        "count": 200,
-        "path": "data/raw/2027-01-01/robinhood.json.gz"
+        "date": "2027-01-02",
+        "count": 201,
+        "path": "data/raw/2027-01-02/robinhood.json.gz"
       },
       "secondary": {
         "provider": "Headcount Labs",
